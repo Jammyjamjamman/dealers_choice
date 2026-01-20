@@ -417,7 +417,6 @@ static int selected_card_back = -1;
 void select_card_back_for_game(void) {
   selected_card_back =
       pcg32_boundedrand_r(&rng, sizeof(card_back_styles) / sizeof(card_back_styles[0]));
-  printf("Selected card back style index: %d\n", selected_card_back);
 }
 
 static void draw_card_back_pattern(SDL_Renderer *renderer, SDL_Rect *card_rect) {
